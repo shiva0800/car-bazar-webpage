@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Available Cars - Car Bazar</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+    }
+
+    header, footer {
+      background-color: #1f1f1f;
+      padding: 20px;
+      text-align: center;
+      border-bottom: 2px solid #444;
+    }
+
+    header h1, footer p {
+      margin: 0;
+      color: #00ffcc;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin: 0 15px;
+      font-size: 18px;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #00ffcc;
+    }
+
+    main {
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #00ffcc;
+      font-size: 28px;
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .car-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .car-card {
+      background-color: #1e1e1e;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 255, 204, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .car-card:hover {
+      transform: scale(1.03);
+    }
+
+    .car-card h3 {
+      color: #00ffcc;
+      margin-bottom: 10px;
+    }
+
+    .car-card p {
+      color: #ccc;
+      line-height: 1.5;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Car Bazar</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="cars.html">Available Cars</a>
+      <a href="login.html">Login</a>
+      <a href="contact.html">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Available Cars</h2>
+    <div class="car-grid">
+      <div class="car-card">
+      <img src="C:\Users\Admin\OneDrive\Desktop\car bazar project\i20.jpg" alt="Car 2">
+      <h3>Hyundai i20</h3>
+        <p>Year: 2021<br>Price: ₹7.5 Lakhs<br>Fuel: Petrol</p>
+      </div>
+      <div class="car-card">
+      <img src="C:\Users\Admin\OneDrive\Desktop\car bazar project\swift.jpg" alt="Car 2">
+      <h3>Maruti Suzuki Swift</h3>
+        <p>Year: 2020<br>Price: ₹6 Lakhs<br>Fuel: Petrol</p>
+      </div>
+      <div class="car-card">
+      <img src= "C:\Users\Admin\OneDrive\Desktop\car bazar project\thar.jpg"alt="Car 2">
+        <h3>Mahindra Thar</h3>
+      <img src= alt="Car 2">
+        <p>Year: 2023<br>Price: ₹14 Lakhs<br>Fuel: Diesel</p>
+      </div>
+      <div class="car-card">
+      <img src="C:\Users\Admin\OneDrive\Desktop\car bazar project\'tata nexon.jpg"  alt="Car 2">
+        <h3>Tata Nexon EV</h3>
+
+        <p>Year: 2022<br>Price: ₹16 Lakhs<br>Fuel: Electric</p>
+      </div>
+    </div>
+  </main>
+  <footer>
+    <p>&copy; 2025 Car Bazar. All rights reserved.</p>
+    <p>designed by shivang kaushal </p>
+    <p> email- shivangkaushal2006@gmail.com</p>
+  </footer>
+</body>
+</html>
